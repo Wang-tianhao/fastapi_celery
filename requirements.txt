@@ -13,7 +13,7 @@ click-repl==0.2.0
 Deprecated==1.2.13
 fastapi==0.85.1
 flower==1.2.0
-h11==0.14.0
+h11==0.16.0
 httptools==0.5.0
 humanize==4.4.0
 idna==3.4
